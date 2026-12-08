@@ -1,0 +1,49 @@
+
+body {
+    font-family: Arial;
+    background-color: #e6f0b7;
+    color: rgb(14, 13, 13);
+    margin: 50px;
+}
+h1 {
+    color:olivedrab;
+    text-align: center;
+    font-family:'times new roman';
+}
+
+h2 {
+    color:rgb(230, 115, 161);
+    padding: 20px;
+    background-color: #c8cbc8;
+    border-radius: 15px;
+    font-family: 'times new roman';
+}
+
+p {
+    font-size: 18px;
+    color: #5d5c5c;
+    font-family: 'times new roman';
+}
+
+.highlight {
+    background-color: #0aa63e;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+img {
+    border-radius: 15px;
+}
+ul {
+    padding: 20px;
+    background-color: hsl(120, 82%, 87%);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#helloButton {
+    background-color: #6863f3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
