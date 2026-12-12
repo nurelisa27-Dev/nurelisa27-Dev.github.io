@@ -47,3 +47,11 @@ ul {
     border-radius: 5px;
     cursor: pointer;
 }
+.hani {
+    background-color: #f3f368;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
